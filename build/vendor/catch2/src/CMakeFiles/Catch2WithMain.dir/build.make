@@ -52,10 +52,10 @@ RM = "C:\Program Files\CMake\bin\cmake.exe" -E rm -f
 EQUALS = =
 
 # The top-level source directory on which CMake was run.
-CMAKE_SOURCE_DIR = C:\GameDevelopment\C++\Projects\Games-Templated-Library
+CMAKE_SOURCE_DIR = C:\GameDevelopment\C++\Projects\Games-Template-Library
 
 # The top-level build directory on which CMake was run.
-CMAKE_BINARY_DIR = C:\GameDevelopment\C++\Projects\Games-Templated-Library\build
+CMAKE_BINARY_DIR = C:\GameDevelopment\C++\Projects\Games-Template-Library\build
 
 # Include any dependencies generated for this target.
 include vendor/Catch2/src/CMakeFiles/Catch2WithMain.dir/depend.make
@@ -73,18 +73,18 @@ vendor/Catch2/src/CMakeFiles/Catch2WithMain.dir/codegen:
 
 vendor/Catch2/src/CMakeFiles/Catch2WithMain.dir/catch2/internal/catch_main.cpp.obj: vendor/Catch2/src/CMakeFiles/Catch2WithMain.dir/flags.make
 vendor/Catch2/src/CMakeFiles/Catch2WithMain.dir/catch2/internal/catch_main.cpp.obj: vendor/Catch2/src/CMakeFiles/Catch2WithMain.dir/includes_CXX.rsp
-vendor/Catch2/src/CMakeFiles/Catch2WithMain.dir/catch2/internal/catch_main.cpp.obj: C:/GameDevelopment/C++/Projects/Games-Templated-Library/vendor/Catch2/src/catch2/internal/catch_main.cpp
+vendor/Catch2/src/CMakeFiles/Catch2WithMain.dir/catch2/internal/catch_main.cpp.obj: C:/GameDevelopment/C++/Projects/Games-Template-Library/vendor/Catch2/src/catch2/internal/catch_main.cpp
 vendor/Catch2/src/CMakeFiles/Catch2WithMain.dir/catch2/internal/catch_main.cpp.obj: vendor/Catch2/src/CMakeFiles/Catch2WithMain.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=C:\GameDevelopment\C++\Projects\Games-Templated-Library\build\CMakeFiles --progress-num=$(CMAKE_PROGRESS_1) "Building CXX object vendor/Catch2/src/CMakeFiles/Catch2WithMain.dir/catch2/internal/catch_main.cpp.obj"
-	cd /d C:\GameDevelopment\C++\Projects\Games-Templated-Library\build\vendor\Catch2\src && C:\msys64\ucrt64\bin\c++.exe $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT vendor/Catch2/src/CMakeFiles/Catch2WithMain.dir/catch2/internal/catch_main.cpp.obj -MF CMakeFiles\Catch2WithMain.dir\catch2\internal\catch_main.cpp.obj.d -o CMakeFiles\Catch2WithMain.dir\catch2\internal\catch_main.cpp.obj -c C:\GameDevelopment\C++\Projects\Games-Templated-Library\vendor\Catch2\src\catch2\internal\catch_main.cpp
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=C:\GameDevelopment\C++\Projects\Games-Template-Library\build\CMakeFiles --progress-num=$(CMAKE_PROGRESS_1) "Building CXX object vendor/Catch2/src/CMakeFiles/Catch2WithMain.dir/catch2/internal/catch_main.cpp.obj"
+	cd /d C:\GameDevelopment\C++\Projects\Games-Template-Library\build\vendor\Catch2\src && C:\msys64\ucrt64\bin\c++.exe $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT vendor/Catch2/src/CMakeFiles/Catch2WithMain.dir/catch2/internal/catch_main.cpp.obj -MF CMakeFiles\Catch2WithMain.dir\catch2\internal\catch_main.cpp.obj.d -o CMakeFiles\Catch2WithMain.dir\catch2\internal\catch_main.cpp.obj -c C:\GameDevelopment\C++\Projects\Games-Template-Library\vendor\Catch2\src\catch2\internal\catch_main.cpp
 
 vendor/Catch2/src/CMakeFiles/Catch2WithMain.dir/catch2/internal/catch_main.cpp.i: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing CXX source to CMakeFiles/Catch2WithMain.dir/catch2/internal/catch_main.cpp.i"
-	cd /d C:\GameDevelopment\C++\Projects\Games-Templated-Library\build\vendor\Catch2\src && C:\msys64\ucrt64\bin\c++.exe $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E C:\GameDevelopment\C++\Projects\Games-Templated-Library\vendor\Catch2\src\catch2\internal\catch_main.cpp > CMakeFiles\Catch2WithMain.dir\catch2\internal\catch_main.cpp.i
+	cd /d C:\GameDevelopment\C++\Projects\Games-Template-Library\build\vendor\Catch2\src && C:\msys64\ucrt64\bin\c++.exe $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E C:\GameDevelopment\C++\Projects\Games-Template-Library\vendor\Catch2\src\catch2\internal\catch_main.cpp > CMakeFiles\Catch2WithMain.dir\catch2\internal\catch_main.cpp.i
 
 vendor/Catch2/src/CMakeFiles/Catch2WithMain.dir/catch2/internal/catch_main.cpp.s: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling CXX source to assembly CMakeFiles/Catch2WithMain.dir/catch2/internal/catch_main.cpp.s"
-	cd /d C:\GameDevelopment\C++\Projects\Games-Templated-Library\build\vendor\Catch2\src && C:\msys64\ucrt64\bin\c++.exe $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S C:\GameDevelopment\C++\Projects\Games-Templated-Library\vendor\Catch2\src\catch2\internal\catch_main.cpp -o CMakeFiles\Catch2WithMain.dir\catch2\internal\catch_main.cpp.s
+	cd /d C:\GameDevelopment\C++\Projects\Games-Template-Library\build\vendor\Catch2\src && C:\msys64\ucrt64\bin\c++.exe $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S C:\GameDevelopment\C++\Projects\Games-Template-Library\vendor\Catch2\src\catch2\internal\catch_main.cpp -o CMakeFiles\Catch2WithMain.dir\catch2\internal\catch_main.cpp.s
 
 # Object files for target Catch2WithMain
 Catch2WithMain_OBJECTS = \
@@ -93,22 +93,22 @@ Catch2WithMain_OBJECTS = \
 # External object files for target Catch2WithMain
 Catch2WithMain_EXTERNAL_OBJECTS =
 
-vendor/Catch2/src/libCatch2Maind.a: vendor/Catch2/src/CMakeFiles/Catch2WithMain.dir/catch2/internal/catch_main.cpp.obj
-vendor/Catch2/src/libCatch2Maind.a: vendor/Catch2/src/CMakeFiles/Catch2WithMain.dir/build.make
-vendor/Catch2/src/libCatch2Maind.a: vendor/Catch2/src/CMakeFiles/Catch2WithMain.dir/link.txt
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --bold --progress-dir=C:\GameDevelopment\C++\Projects\Games-Templated-Library\build\CMakeFiles --progress-num=$(CMAKE_PROGRESS_2) "Linking CXX static library libCatch2Maind.a"
-	cd /d C:\GameDevelopment\C++\Projects\Games-Templated-Library\build\vendor\Catch2\src && $(CMAKE_COMMAND) -P CMakeFiles\Catch2WithMain.dir\cmake_clean_target.cmake
-	cd /d C:\GameDevelopment\C++\Projects\Games-Templated-Library\build\vendor\Catch2\src && $(CMAKE_COMMAND) -E cmake_link_script CMakeFiles\Catch2WithMain.dir\link.txt --verbose=$(VERBOSE)
+vendor/Catch2/src/libCatch2Main.a: vendor/Catch2/src/CMakeFiles/Catch2WithMain.dir/catch2/internal/catch_main.cpp.obj
+vendor/Catch2/src/libCatch2Main.a: vendor/Catch2/src/CMakeFiles/Catch2WithMain.dir/build.make
+vendor/Catch2/src/libCatch2Main.a: vendor/Catch2/src/CMakeFiles/Catch2WithMain.dir/link.txt
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --bold --progress-dir=C:\GameDevelopment\C++\Projects\Games-Template-Library\build\CMakeFiles --progress-num=$(CMAKE_PROGRESS_2) "Linking CXX static library libCatch2Main.a"
+	cd /d C:\GameDevelopment\C++\Projects\Games-Template-Library\build\vendor\Catch2\src && $(CMAKE_COMMAND) -P CMakeFiles\Catch2WithMain.dir\cmake_clean_target.cmake
+	cd /d C:\GameDevelopment\C++\Projects\Games-Template-Library\build\vendor\Catch2\src && $(CMAKE_COMMAND) -E cmake_link_script CMakeFiles\Catch2WithMain.dir\link.txt --verbose=$(VERBOSE)
 
 # Rule to build all files generated by this target.
-vendor/Catch2/src/CMakeFiles/Catch2WithMain.dir/build: vendor/Catch2/src/libCatch2Maind.a
+vendor/Catch2/src/CMakeFiles/Catch2WithMain.dir/build: vendor/Catch2/src/libCatch2Main.a
 .PHONY : vendor/Catch2/src/CMakeFiles/Catch2WithMain.dir/build
 
 vendor/Catch2/src/CMakeFiles/Catch2WithMain.dir/clean:
-	cd /d C:\GameDevelopment\C++\Projects\Games-Templated-Library\build\vendor\Catch2\src && $(CMAKE_COMMAND) -P CMakeFiles\Catch2WithMain.dir\cmake_clean.cmake
+	cd /d C:\GameDevelopment\C++\Projects\Games-Template-Library\build\vendor\Catch2\src && $(CMAKE_COMMAND) -P CMakeFiles\Catch2WithMain.dir\cmake_clean.cmake
 .PHONY : vendor/Catch2/src/CMakeFiles/Catch2WithMain.dir/clean
 
 vendor/Catch2/src/CMakeFiles/Catch2WithMain.dir/depend:
-	$(CMAKE_COMMAND) -E cmake_depends "MinGW Makefiles" C:\GameDevelopment\C++\Projects\Games-Templated-Library C:\GameDevelopment\C++\Projects\Games-Templated-Library\vendor\Catch2\src C:\GameDevelopment\C++\Projects\Games-Templated-Library\build C:\GameDevelopment\C++\Projects\Games-Templated-Library\build\vendor\Catch2\src C:\GameDevelopment\C++\Projects\Games-Templated-Library\build\vendor\Catch2\src\CMakeFiles\Catch2WithMain.dir\DependInfo.cmake "--color=$(COLOR)" Catch2WithMain
+	$(CMAKE_COMMAND) -E cmake_depends "MinGW Makefiles" C:\GameDevelopment\C++\Projects\Games-Template-Library C:\GameDevelopment\C++\Projects\Games-Template-Library\vendor\Catch2\src C:\GameDevelopment\C++\Projects\Games-Template-Library\build C:\GameDevelopment\C++\Projects\Games-Template-Library\build\vendor\Catch2\src C:\GameDevelopment\C++\Projects\Games-Template-Library\build\vendor\Catch2\src\CMakeFiles\Catch2WithMain.dir\DependInfo.cmake "--color=$(COLOR)" Catch2WithMain
 .PHONY : vendor/Catch2/src/CMakeFiles/Catch2WithMain.dir/depend
 

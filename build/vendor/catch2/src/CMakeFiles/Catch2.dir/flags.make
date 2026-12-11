@@ -6,5 +6,5 @@ CXX_DEFINES =
 
 CXX_INCLUDES = @CMakeFiles/Catch2.dir/includes_CXX.rsp
 
-CXX_FLAGS = -g -std=gnu++17 -ffile-prefix-map=C:/GameDevelopment/C++/Projects/Games-Templated-Library/vendor/Catch2/=
+CXX_FLAGS = -std=gnu++17 -ffile-prefix-map=C:/GameDevelopment/C++/Projects/Games-Template-Library/vendor/Catch2/=
 

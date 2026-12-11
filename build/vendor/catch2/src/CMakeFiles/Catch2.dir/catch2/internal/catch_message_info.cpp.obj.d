@@ -1,10 +1,10 @@
 vendor/Catch2/src/CMakeFiles/Catch2.dir/catch2/internal/catch_message_info.cpp.obj: \
- C:\GameDevelopment\C++\Projects\Games-Templated-Library\vendor\Catch2\src\catch2\internal\catch_message_info.cpp \
- C:/GameDevelopment/C++/Projects/Games-Templated-Library/vendor/Catch2/src/catch2/internal/catch_message_info.hpp \
- C:/GameDevelopment/C++/Projects/Games-Templated-Library/vendor/Catch2/src/catch2/internal/catch_deprecation_macro.hpp \
- C:/GameDevelopment/C++/Projects/Games-Templated-Library/build/vendor/Catch2/generated-includes/catch2/catch_user_config.hpp \
- C:/GameDevelopment/C++/Projects/Games-Templated-Library/vendor/Catch2/src/catch2/internal/catch_result_type.hpp \
- C:/GameDevelopment/C++/Projects/Games-Templated-Library/vendor/Catch2/src/catch2/internal/catch_source_line_info.hpp \
+ C:\GameDevelopment\C++\Projects\Games-Template-Library\vendor\Catch2\src\catch2\internal\catch_message_info.cpp \
+ C:/GameDevelopment/C++/Projects/Games-Template-Library/vendor/Catch2/src/catch2/internal/catch_message_info.hpp \
+ C:/GameDevelopment/C++/Projects/Games-Template-Library/vendor/Catch2/src/catch2/internal/catch_deprecation_macro.hpp \
+ C:/GameDevelopment/C++/Projects/Games-Template-Library/build/vendor/Catch2/generated-includes/catch2/catch_user_config.hpp \
+ C:/GameDevelopment/C++/Projects/Games-Template-Library/vendor/Catch2/src/catch2/internal/catch_result_type.hpp \
+ C:/GameDevelopment/C++/Projects/Games-Template-Library/vendor/Catch2/src/catch2/internal/catch_source_line_info.hpp \
  C:/msys64/ucrt64/include/c++/16.2.0/cstddef \
  C:/msys64/ucrt64/include/c++/16.2.0/x86_64-w64-mingw32/bits/c++config.h \
  C:/msys64/ucrt64/include/c++/16.2.0/x86_64-w64-mingw32/bits/os_defines.h \
@@ -45,8 +45,8 @@ vendor/Catch2/src/CMakeFiles/Catch2.dir/catch2/internal/catch_message_info.cpp.o
  C:/msys64/ucrt64/include/_mingw_stat64.h \
  C:/msys64/ucrt64/include/_mingw_locale.h \
  C:/msys64/ucrt64/include/sec_api/wchar_s.h \
- C:/GameDevelopment/C++/Projects/Games-Templated-Library/vendor/Catch2/src/catch2/internal/catch_stringref.hpp \
- C:/GameDevelopment/C++/Projects/Games-Templated-Library/vendor/Catch2/src/catch2/internal/catch_lifetimebound.hpp \
+ C:/GameDevelopment/C++/Projects/Games-Template-Library/vendor/Catch2/src/catch2/internal/catch_stringref.hpp \
+ C:/GameDevelopment/C++/Projects/Games-Template-Library/vendor/Catch2/src/catch2/internal/catch_lifetimebound.hpp \
  C:/msys64/ucrt64/include/c++/16.2.0/string \
  C:/msys64/ucrt64/include/c++/16.2.0/bits/char_traits.h \
  C:/msys64/ucrt64/include/c++/16.2.0/type_traits \
@@ -123,4 +123,4 @@ vendor/Catch2/src/CMakeFiles/Catch2.dir/catch2/internal/catch_message_info.cpp.o
  C:/msys64/ucrt64/include/c++/16.2.0/cassert \
  C:/msys64/ucrt64/include/assert.h \
  C:/msys64/ucrt64/include/c++/16.2.0/cstring \
- C:/GameDevelopment/C++/Projects/Games-Templated-Library/vendor/Catch2/src/catch2/internal/catch_thread_local.hpp
+ C:/GameDevelopment/C++/Projects/Games-Template-Library/vendor/Catch2/src/catch2/internal/catch_thread_local.hpp

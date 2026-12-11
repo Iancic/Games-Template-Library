@@ -1,6 +1,6 @@
 vendor/Catch2/src/CMakeFiles/Catch2.dir/catch2/internal/catch_debug_console.cpp.obj: \
- C:\GameDevelopment\C++\Projects\Games-Templated-Library\vendor\Catch2\src\catch2\internal\catch_debug_console.cpp \
- C:/GameDevelopment/C++/Projects/Games-Templated-Library/vendor/Catch2/src/catch2/internal/catch_debug_console.hpp \
+ C:\GameDevelopment\C++\Projects\Games-Template-Library\vendor\Catch2\src\catch2\internal\catch_debug_console.cpp \
+ C:/GameDevelopment/C++/Projects/Games-Template-Library/vendor/Catch2/src/catch2/internal/catch_debug_console.hpp \
  C:/msys64/ucrt64/include/c++/16.2.0/string \
  C:/msys64/ucrt64/include/c++/16.2.0/bits/requires_hosted.h \
  C:/msys64/ucrt64/include/c++/16.2.0/x86_64-w64-mingw32/bits/c++config.h \
@@ -113,10 +113,10 @@ vendor/Catch2/src/CMakeFiles/Catch2.dir/catch2/internal/catch_debug_console.cpp.
  C:/msys64/ucrt64/include/c++/16.2.0/bits/uses_allocator_args.h \
  C:/msys64/ucrt64/include/c++/16.2.0/tuple \
  C:/msys64/ucrt64/include/c++/16.2.0/bits/invoke.h \
- C:/GameDevelopment/C++/Projects/Games-Templated-Library/vendor/Catch2/src/catch2/internal/catch_config_android_logwrite.hpp \
- C:/GameDevelopment/C++/Projects/Games-Templated-Library/build/vendor/Catch2/generated-includes/catch2/catch_user_config.hpp \
- C:/GameDevelopment/C++/Projects/Games-Templated-Library/vendor/Catch2/src/catch2/internal/catch_platform.hpp \
- C:/GameDevelopment/C++/Projects/Games-Templated-Library/vendor/Catch2/src/catch2/internal/catch_windows_h_proxy.hpp \
+ C:/GameDevelopment/C++/Projects/Games-Template-Library/vendor/Catch2/src/catch2/internal/catch_config_android_logwrite.hpp \
+ C:/GameDevelopment/C++/Projects/Games-Template-Library/build/vendor/Catch2/generated-includes/catch2/catch_user_config.hpp \
+ C:/GameDevelopment/C++/Projects/Games-Template-Library/vendor/Catch2/src/catch2/internal/catch_platform.hpp \
+ C:/GameDevelopment/C++/Projects/Games-Template-Library/vendor/Catch2/src/catch2/internal/catch_windows_h_proxy.hpp \
  C:/msys64/ucrt64/include/windows.h C:/msys64/ucrt64/include/sdkddkver.h \
  C:/msys64/ucrt64/include/excpt.h \
  C:/msys64/ucrt64/lib/gcc/x86_64-w64-mingw32/16.2.0/include/stdarg.h \
@@ -294,7 +294,7 @@ vendor/Catch2/src/CMakeFiles/Catch2.dir/catch2/internal/catch_debug_console.cpp.
  C:/msys64/ucrt64/include/sec_api/stralign_s.h \
  C:/msys64/ucrt64/include/winsvc.h C:/msys64/ucrt64/include/mcx.h \
  C:/msys64/ucrt64/include/imm.h \
- C:/GameDevelopment/C++/Projects/Games-Templated-Library/vendor/Catch2/src/catch2/internal/catch_stdstreams.hpp \
+ C:/GameDevelopment/C++/Projects/Games-Template-Library/vendor/Catch2/src/catch2/internal/catch_stdstreams.hpp \
  C:/msys64/ucrt64/include/c++/16.2.0/ostream \
  C:/msys64/ucrt64/include/c++/16.2.0/bits/ostream.h \
  C:/msys64/ucrt64/include/c++/16.2.0/ios \

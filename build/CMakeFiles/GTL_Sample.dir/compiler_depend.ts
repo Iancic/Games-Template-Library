@@ -1,2 +1,2 @@
 # CMAKE generated file: DO NOT EDIT!
-# Timestamp file for compiler generated dependencies management for GTL_Sample.
+# Timestamp file for compiler generated dependencies management for gtl_sample.

@@ -20,7 +20,7 @@ public:
 
 vector(std::initializer_list<T> list)
 {
-  m_data = malloc(sizeof(T) *  list.size());
+  //m_data = malloc(sizeof(T) *  list.size());
 
   for (auto element: list)
   {

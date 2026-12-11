@@ -213,8 +213,8 @@ file(REMOVE_RECURSE
   "CMakeFiles/Catch2.dir/catch2/reporters/catch_reporter_teamcity.cpp.obj.d"
   "CMakeFiles/Catch2.dir/catch2/reporters/catch_reporter_xml.cpp.obj"
   "CMakeFiles/Catch2.dir/catch2/reporters/catch_reporter_xml.cpp.obj.d"
-  "libCatch2d.a"
-  "libCatch2d.pdb"
+  "libCatch2.a"
+  "libCatch2.pdb"
 )
 
 # Per-language clean rules from dependency scanning.

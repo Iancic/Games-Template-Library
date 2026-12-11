@@ -1,8 +1,8 @@
 vendor/Catch2/src/CMakeFiles/Catch2.dir/catch2/catch_translate_exception.cpp.obj: \
- C:\GameDevelopment\C++\Projects\Games-Templated-Library\vendor\Catch2\src\catch2\catch_translate_exception.cpp \
- C:/GameDevelopment/C++/Projects/Games-Templated-Library/vendor/Catch2/src/catch2/catch_translate_exception.hpp \
- C:/GameDevelopment/C++/Projects/Games-Templated-Library/vendor/Catch2/src/catch2/interfaces/catch_interfaces_exception.hpp \
- C:/GameDevelopment/C++/Projects/Games-Templated-Library/vendor/Catch2/src/catch2/internal/catch_unique_ptr.hpp \
+ C:\GameDevelopment\C++\Projects\Games-Template-Library\vendor\Catch2\src\catch2\catch_translate_exception.cpp \
+ C:/GameDevelopment/C++/Projects/Games-Template-Library/vendor/Catch2/src/catch2/catch_translate_exception.hpp \
+ C:/GameDevelopment/C++/Projects/Games-Template-Library/vendor/Catch2/src/catch2/interfaces/catch_interfaces_exception.hpp \
+ C:/GameDevelopment/C++/Projects/Games-Template-Library/vendor/Catch2/src/catch2/internal/catch_unique_ptr.hpp \
  C:/msys64/ucrt64/include/c++/16.2.0/cassert \
  C:/msys64/ucrt64/include/c++/16.2.0/x86_64-w64-mingw32/bits/c++config.h \
  C:/msys64/ucrt64/include/c++/16.2.0/x86_64-w64-mingw32/bits/os_defines.h \
@@ -27,7 +27,7 @@ vendor/Catch2/src/CMakeFiles/Catch2.dir/catch2/catch_translate_exception.cpp.obj
  C:/msys64/ucrt64/include/c++/16.2.0/bits/std_abs.h \
  C:/msys64/ucrt64/include/c++/16.2.0/type_traits \
  C:/msys64/ucrt64/include/c++/16.2.0/bits/version.h \
- C:/GameDevelopment/C++/Projects/Games-Templated-Library/vendor/Catch2/src/catch2/internal/catch_move_and_forward.hpp \
+ C:/GameDevelopment/C++/Projects/Games-Template-Library/vendor/Catch2/src/catch2/internal/catch_move_and_forward.hpp \
  C:/msys64/ucrt64/include/c++/16.2.0/string \
  C:/msys64/ucrt64/include/c++/16.2.0/bits/requires_hosted.h \
  C:/msys64/ucrt64/include/c++/16.2.0/bits/stringfwd.h \
@@ -124,14 +124,14 @@ vendor/Catch2/src/CMakeFiles/Catch2.dir/catch2/catch_translate_exception.cpp.obj
  C:/msys64/ucrt64/include/c++/16.2.0/bits/stl_vector.h \
  C:/msys64/ucrt64/include/c++/16.2.0/bits/stl_bvector.h \
  C:/msys64/ucrt64/include/c++/16.2.0/bits/vector.tcc \
- C:/GameDevelopment/C++/Projects/Games-Templated-Library/vendor/Catch2/src/catch2/internal/catch_compiler_capabilities.hpp \
- C:/GameDevelopment/C++/Projects/Games-Templated-Library/vendor/Catch2/src/catch2/internal/catch_platform.hpp \
- C:/GameDevelopment/C++/Projects/Games-Templated-Library/build/vendor/Catch2/generated-includes/catch2/catch_user_config.hpp \
- C:/GameDevelopment/C++/Projects/Games-Templated-Library/vendor/Catch2/src/catch2/internal/catch_unique_name.hpp \
- C:/GameDevelopment/C++/Projects/Games-Templated-Library/vendor/Catch2/src/catch2/internal/catch_config_counter.hpp \
+ C:/GameDevelopment/C++/Projects/Games-Template-Library/vendor/Catch2/src/catch2/internal/catch_compiler_capabilities.hpp \
+ C:/GameDevelopment/C++/Projects/Games-Template-Library/vendor/Catch2/src/catch2/internal/catch_platform.hpp \
+ C:/GameDevelopment/C++/Projects/Games-Template-Library/build/vendor/Catch2/generated-includes/catch2/catch_user_config.hpp \
+ C:/GameDevelopment/C++/Projects/Games-Template-Library/vendor/Catch2/src/catch2/internal/catch_unique_name.hpp \
+ C:/GameDevelopment/C++/Projects/Games-Template-Library/vendor/Catch2/src/catch2/internal/catch_config_counter.hpp \
  C:/msys64/ucrt64/include/c++/16.2.0/exception \
  C:/msys64/ucrt64/include/c++/16.2.0/bits/exception_ptr.h \
  C:/msys64/ucrt64/include/c++/16.2.0/bits/cxxabi_init_exception.h \
  C:/msys64/ucrt64/include/c++/16.2.0/typeinfo \
  C:/msys64/ucrt64/include/c++/16.2.0/bits/nested_exception.h \
- C:/GameDevelopment/C++/Projects/Games-Templated-Library/vendor/Catch2/src/catch2/interfaces/catch_interfaces_registry_hub.hpp
+ C:/GameDevelopment/C++/Projects/Games-Template-Library/vendor/Catch2/src/catch2/interfaces/catch_interfaces_registry_hub.hpp

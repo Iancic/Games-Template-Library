@@ -1,6 +1,6 @@
 vendor/Catch2/src/CMakeFiles/Catch2.dir/catch2/generators/catch_generator_exception.cpp.obj: \
- C:\GameDevelopment\C++\Projects\Games-Templated-Library\vendor\Catch2\src\catch2\generators\catch_generator_exception.cpp \
- C:/GameDevelopment/C++/Projects/Games-Templated-Library/vendor/Catch2/src/catch2/generators/catch_generator_exception.hpp \
+ C:\GameDevelopment\C++\Projects\Games-Template-Library\vendor\Catch2\src\catch2\generators\catch_generator_exception.cpp \
+ C:/GameDevelopment/C++/Projects/Games-Template-Library/vendor/Catch2/src/catch2/generators/catch_generator_exception.hpp \
  C:/msys64/ucrt64/include/c++/16.2.0/exception \
  C:/msys64/ucrt64/include/c++/16.2.0/x86_64-w64-mingw32/bits/c++config.h \
  C:/msys64/ucrt64/include/c++/16.2.0/x86_64-w64-mingw32/bits/os_defines.h \

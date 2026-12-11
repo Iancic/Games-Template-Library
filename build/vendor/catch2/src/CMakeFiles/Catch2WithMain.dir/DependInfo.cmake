@@ -8,7 +8,7 @@ set(CMAKE_DEPENDS_LANGUAGES
 
 # The set of dependency files which are needed:
 set(CMAKE_DEPENDS_DEPENDENCY_FILES
-  "C:/GameDevelopment/C++/Projects/Games-Templated-Library/vendor/Catch2/src/catch2/internal/catch_main.cpp" "vendor/Catch2/src/CMakeFiles/Catch2WithMain.dir/catch2/internal/catch_main.cpp.obj" "gcc" "vendor/Catch2/src/CMakeFiles/Catch2WithMain.dir/catch2/internal/catch_main.cpp.obj.d"
+  "C:/GameDevelopment/C++/Projects/Games-Template-Library/vendor/Catch2/src/catch2/internal/catch_main.cpp" "vendor/Catch2/src/CMakeFiles/Catch2WithMain.dir/catch2/internal/catch_main.cpp.obj" "gcc" "vendor/Catch2/src/CMakeFiles/Catch2WithMain.dir/catch2/internal/catch_main.cpp.obj.d"
   )
 
 # Targets to which this target links which contain Fortran sources.

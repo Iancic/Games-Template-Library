@@ -1,7 +1,7 @@
 vendor/Catch2/src/CMakeFiles/Catch2.dir/catch2/interfaces/catch_interfaces_generatortracker.cpp.obj: \
- C:\GameDevelopment\C++\Projects\Games-Templated-Library\vendor\Catch2\src\catch2\interfaces\catch_interfaces_generatortracker.cpp \
- C:/GameDevelopment/C++/Projects/Games-Templated-Library/vendor/Catch2/src/catch2/interfaces/catch_interfaces_generatortracker.hpp \
- C:/GameDevelopment/C++/Projects/Games-Templated-Library/vendor/Catch2/src/catch2/internal/catch_unique_ptr.hpp \
+ C:\GameDevelopment\C++\Projects\Games-Template-Library\vendor\Catch2\src\catch2\interfaces\catch_interfaces_generatortracker.cpp \
+ C:/GameDevelopment/C++/Projects/Games-Template-Library/vendor/Catch2/src/catch2/interfaces/catch_interfaces_generatortracker.hpp \
+ C:/GameDevelopment/C++/Projects/Games-Template-Library/vendor/Catch2/src/catch2/internal/catch_unique_ptr.hpp \
  C:/msys64/ucrt64/include/c++/16.2.0/cassert \
  C:/msys64/ucrt64/include/c++/16.2.0/x86_64-w64-mingw32/bits/c++config.h \
  C:/msys64/ucrt64/include/c++/16.2.0/x86_64-w64-mingw32/bits/os_defines.h \
@@ -26,9 +26,9 @@ vendor/Catch2/src/CMakeFiles/Catch2.dir/catch2/interfaces/catch_interfaces_gener
  C:/msys64/ucrt64/include/c++/16.2.0/bits/std_abs.h \
  C:/msys64/ucrt64/include/c++/16.2.0/type_traits \
  C:/msys64/ucrt64/include/c++/16.2.0/bits/version.h \
- C:/GameDevelopment/C++/Projects/Games-Templated-Library/vendor/Catch2/src/catch2/internal/catch_move_and_forward.hpp \
- C:/GameDevelopment/C++/Projects/Games-Templated-Library/vendor/Catch2/src/catch2/internal/catch_stringref.hpp \
- C:/GameDevelopment/C++/Projects/Games-Templated-Library/vendor/Catch2/src/catch2/internal/catch_lifetimebound.hpp \
+ C:/GameDevelopment/C++/Projects/Games-Template-Library/vendor/Catch2/src/catch2/internal/catch_move_and_forward.hpp \
+ C:/GameDevelopment/C++/Projects/Games-Template-Library/vendor/Catch2/src/catch2/internal/catch_stringref.hpp \
+ C:/GameDevelopment/C++/Projects/Games-Template-Library/vendor/Catch2/src/catch2/internal/catch_lifetimebound.hpp \
  C:/msys64/ucrt64/include/c++/16.2.0/cstddef \
  C:/msys64/ucrt64/lib/gcc/x86_64-w64-mingw32/16.2.0/include/stddef.h \
  C:/msys64/ucrt64/include/stddef.h \
@@ -121,8 +121,8 @@ vendor/Catch2/src/CMakeFiles/Catch2.dir/catch2/interfaces/catch_interfaces_gener
  C:/msys64/ucrt64/include/c++/16.2.0/tuple \
  C:/msys64/ucrt64/include/c++/16.2.0/bits/invoke.h \
  C:/msys64/ucrt64/include/c++/16.2.0/cstring \
- C:/GameDevelopment/C++/Projects/Games-Templated-Library/vendor/Catch2/src/catch2/generators/catch_generators.hpp \
- C:/GameDevelopment/C++/Projects/Games-Templated-Library/vendor/Catch2/src/catch2/catch_tostring.hpp \
+ C:/GameDevelopment/C++/Projects/Games-Template-Library/vendor/Catch2/src/catch2/generators/catch_generators.hpp \
+ C:/GameDevelopment/C++/Projects/Games-Template-Library/vendor/Catch2/src/catch2/catch_tostring.hpp \
  C:/msys64/ucrt64/include/c++/16.2.0/ctime \
  C:/msys64/ucrt64/include/time.h C:/msys64/ucrt64/include/sys/timeb.h \
  C:/msys64/ucrt64/include/sec_api/sys/timeb_s.h \
@@ -134,12 +134,12 @@ vendor/Catch2/src/CMakeFiles/Catch2.dir/catch2/interfaces/catch_interfaces_gener
  C:/msys64/ucrt64/include/c++/16.2.0/bits/stl_vector.h \
  C:/msys64/ucrt64/include/c++/16.2.0/bits/stl_bvector.h \
  C:/msys64/ucrt64/include/c++/16.2.0/bits/vector.tcc \
- C:/GameDevelopment/C++/Projects/Games-Templated-Library/vendor/Catch2/src/catch2/internal/catch_compiler_capabilities.hpp \
- C:/GameDevelopment/C++/Projects/Games-Templated-Library/vendor/Catch2/src/catch2/internal/catch_platform.hpp \
- C:/GameDevelopment/C++/Projects/Games-Templated-Library/build/vendor/Catch2/generated-includes/catch2/catch_user_config.hpp \
- C:/GameDevelopment/C++/Projects/Games-Templated-Library/vendor/Catch2/src/catch2/internal/catch_config_wchar.hpp \
- C:/GameDevelopment/C++/Projects/Games-Templated-Library/vendor/Catch2/src/catch2/internal/catch_reusable_string_stream.hpp \
- C:/GameDevelopment/C++/Projects/Games-Templated-Library/vendor/Catch2/src/catch2/internal/catch_noncopyable.hpp \
+ C:/GameDevelopment/C++/Projects/Games-Template-Library/vendor/Catch2/src/catch2/internal/catch_compiler_capabilities.hpp \
+ C:/GameDevelopment/C++/Projects/Games-Template-Library/vendor/Catch2/src/catch2/internal/catch_platform.hpp \
+ C:/GameDevelopment/C++/Projects/Games-Template-Library/build/vendor/Catch2/generated-includes/catch2/catch_user_config.hpp \
+ C:/GameDevelopment/C++/Projects/Games-Template-Library/vendor/Catch2/src/catch2/internal/catch_config_wchar.hpp \
+ C:/GameDevelopment/C++/Projects/Games-Template-Library/vendor/Catch2/src/catch2/internal/catch_reusable_string_stream.hpp \
+ C:/GameDevelopment/C++/Projects/Games-Template-Library/vendor/Catch2/src/catch2/internal/catch_noncopyable.hpp \
  C:/msys64/ucrt64/include/c++/16.2.0/ostream \
  C:/msys64/ucrt64/include/c++/16.2.0/bits/ostream.h \
  C:/msys64/ucrt64/include/c++/16.2.0/ios \
@@ -179,8 +179,8 @@ vendor/Catch2/src/CMakeFiles/Catch2.dir/catch2/interfaces/catch_interfaces_gener
  C:/msys64/ucrt64/include/c++/16.2.0/bits/basic_ios.tcc \
  C:/msys64/ucrt64/include/c++/16.2.0/bits/ostream_print.h \
  C:/msys64/ucrt64/include/c++/16.2.0/bits/ostream.tcc \
- C:/GameDevelopment/C++/Projects/Games-Templated-Library/vendor/Catch2/src/catch2/internal/catch_void_type.hpp \
- C:/GameDevelopment/C++/Projects/Games-Templated-Library/vendor/Catch2/src/catch2/internal/catch_enum_info.hpp \
+ C:/GameDevelopment/C++/Projects/Games-Template-Library/vendor/Catch2/src/catch2/internal/catch_void_type.hpp \
+ C:/GameDevelopment/C++/Projects/Games-Template-Library/vendor/Catch2/src/catch2/internal/catch_enum_info.hpp \
  C:/msys64/ucrt64/include/c++/16.2.0/cstdint \
  C:/msys64/ucrt64/lib/gcc/x86_64-w64-mingw32/16.2.0/include/stdint.h \
  C:/msys64/ucrt64/include/stdint.h \
@@ -191,7 +191,7 @@ vendor/Catch2/src/CMakeFiles/Catch2.dir/catch2/interfaces/catch_interfaces_gener
  C:/msys64/ucrt64/include/c++/16.2.0/bits/chrono.h \
  C:/msys64/ucrt64/include/c++/16.2.0/limits \
  C:/msys64/ucrt64/include/c++/16.2.0/bits/parse_numbers.h \
- C:/GameDevelopment/C++/Projects/Games-Templated-Library/vendor/Catch2/src/catch2/generators/catch_generators_throw.hpp \
- C:/GameDevelopment/C++/Projects/Games-Templated-Library/vendor/Catch2/src/catch2/internal/catch_source_line_info.hpp \
- C:/GameDevelopment/C++/Projects/Games-Templated-Library/vendor/Catch2/src/catch2/internal/catch_unique_name.hpp \
- C:/GameDevelopment/C++/Projects/Games-Templated-Library/vendor/Catch2/src/catch2/internal/catch_config_counter.hpp
+ C:/GameDevelopment/C++/Projects/Games-Template-Library/vendor/Catch2/src/catch2/generators/catch_generators_throw.hpp \
+ C:/GameDevelopment/C++/Projects/Games-Template-Library/vendor/Catch2/src/catch2/internal/catch_source_line_info.hpp \
+ C:/GameDevelopment/C++/Projects/Games-Template-Library/vendor/Catch2/src/catch2/internal/catch_unique_name.hpp \
+ C:/GameDevelopment/C++/Projects/Games-Template-Library/vendor/Catch2/src/catch2/internal/catch_config_counter.hpp

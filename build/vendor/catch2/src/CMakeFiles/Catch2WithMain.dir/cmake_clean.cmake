@@ -1,8 +1,8 @@
 file(REMOVE_RECURSE
   "CMakeFiles/Catch2WithMain.dir/catch2/internal/catch_main.cpp.obj"
   "CMakeFiles/Catch2WithMain.dir/catch2/internal/catch_main.cpp.obj.d"
-  "libCatch2Maind.a"
-  "libCatch2Maind.pdb"
+  "libCatch2Main.a"
+  "libCatch2Main.pdb"
 )
 
 # Per-language clean rules from dependency scanning.
