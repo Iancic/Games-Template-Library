@@ -1,0 +1,9 @@
+{
+	"InstallScripts" : 
+	[
+		"C:/GameDevelopment/C++/Projects/Games-Templated-Library/build/cmake_install.cmake",
+		"C:/GameDevelopment/C++/Projects/Games-Templated-Library/build/vendor/Catch2/cmake_install.cmake",
+		"C:/GameDevelopment/C++/Projects/Games-Templated-Library/build/vendor/Catch2/src/cmake_install.cmake"
+	],
+	"Parallel" : false
+}
